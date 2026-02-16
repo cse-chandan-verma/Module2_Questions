@@ -1,0 +1,30 @@
+Batch Code : CAP-JAV-DEC-ONL-0031
+
+1. Write a java program to create a class by the name employee to declare the following variables and methods
+
+Variables: Id, Name, Mail Id, Contact Number, Aadhar number, Pan Number, Date of Birth, Age, Gender, Marital status, Company, Branch, Department, Reporting manager, Designation ,Salary ,Role ,Incentive, UA Number, Year of experience, City, State, Country
+
+Methods: display employe details, Entry, LogIn, Short Break, Task, Update, Meeting, Reverse Knowlege transfer(kt), Long break , Logout, Exit
+
+write a java program to create a class by the name "Java Application" and create 4 employee class type objects then initialize all the varibales and call all the methods 
+
+2. Write a java program to design and develop the java application to achieve the bussiness logic implementation of performing CIRUD(Create, Insert, Read, Update, Delete) Operations on Student class type object
+		Select Your Choice
+		1. Create Student
+		2. Insert Student
+		3. Read Student
+		4. Update Student
+		5. Delete Student
+		6. Exit 
+
+3. Write a java program to display square, cube, sqareroot and cuberoot of the given integer type number.
+
+4. 
+
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cse-chandan-verma/Java-Core.git
+git push -u origin main
